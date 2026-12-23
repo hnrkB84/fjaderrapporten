@@ -2,32 +2,33 @@
   {
     "art": "bergfink",
     "scientificName": "Fringilla montifringilla",
-    "första": "2015-04-19T06:10:00+02:00",
-    "sista": "2015-04-19T06:10:00+02:00",
-    "lokal": "SFTpkt:siteID:869",
-    "kommuner": [
-      "Eksjö"
-    ]
-  },
-  {
-    "art": "björktrast",
-    "scientificName": "Turdus pilaris",
-    "första": "2017-06-14T00:00:00+02:00",
-    "sista": "2021-06-06T04:02:00+02:00",
-    "lokal": "Äpplaholm, Brunnstorp",
+    "första": "2026-04-08T00:00:00+02:00",
+    "sista": "2026-04-08T00:00:00+02:00",
+    "lokal": "Nässjö, Barkeryd",
     "kommuner": [
       "Nässjö",
       "Eksjö"
     ]
   },
   {
-    "art": "bofink",
-    "scientificName": "Fringilla coelebs",
-    "första": "2015-05-14T06:10:00+02:00",
-    "sista": "2015-05-14T06:10:00+02:00",
-    "lokal": "SFTpkt:siteID:870",
+    "art": "björktrast",
+    "scientificName": "Turdus pilaris",
+    "första": "2022-06-01T06:00:00+02:00",
+    "sista": "2022-06-01T06:00:00+02:00",
+    "lokal": "SFTpkt:siteID:2674",
     "kommuner": [
+      "Nässjö",
       "Eksjö"
+    ]
+  },
+  {
+    "art": "blåmes",
+    "scientificName": "Cyanistes caeruleus",
+    "första": "2018-02-08T00:00:00+01:00",
+    "sista": "2018-06-04T00:00:00+02:00",
+    "lokal": "Äpplaholm, Brunnstorp",
+    "kommuner": [
+      "Nässjö"
     ]
   },
   {
@@ -36,6 +37,16 @@
     "första": "2016-06-08T06:10:00+02:00",
     "sista": "2016-06-08T06:10:00+02:00",
     "lokal": "SFTpkt:siteID:2874",
+    "kommuner": [
+      "Sävsjö"
+    ]
+  },
+  {
+    "art": "domherre",
+    "scientificName": "Pyrrhula pyrrhula",
+    "första": "2025-06-04T04:36:00+02:00",
+    "sista": "2025-06-04T04:36:00+02:00",
+    "lokal": "SFTstd:siteId:76",
     "kommuner": [
       "Sävsjö"
     ]
@@ -51,88 +62,75 @@
     ]
   },
   {
-    "art": "dubbeltrast",
-    "scientificName": "Turdus viscivorus",
-    "första": "2022-06-02T04:35:00+02:00",
-    "sista": "2022-06-02T04:35:00+02:00",
-    "lokal": "SFTstd:siteId:76",
-    "kommuner": [
-      "Sävsjö"
-    ]
-  },
-  {
-    "art": "enkelbeckasin",
-    "scientificName": "Gallinago gallinago",
-    "första": "2022-06-02T04:35:00+02:00",
-    "sista": "2022-06-02T04:35:00+02:00",
-    "lokal": "SFTstd:siteId:76",
-    "kommuner": [
-      "Sävsjö"
-    ]
-  },
-  {
     "art": "entita",
     "scientificName": "Poecile palustris",
     "första": "2016-06-01T06:08:00+02:00",
-    "sista": "2020-05-30T04:00:00+02:00",
+    "sista": "2016-06-01T06:08:00+02:00",
     "lokal": "SFTpkt:siteID:956",
     "kommuner": [
-      "Nässjö",
-      "Tranås"
+      "Nässjö"
     ]
   },
   {
     "art": "fiskmås",
     "scientificName": "Larus canus",
     "första": "2016-06-01T06:08:00+02:00",
-    "sista": "2021-06-09T04:27:00+02:00",
+    "sista": "2024-06-03T04:00:00+02:00",
     "lokal": "SFTpkt:siteID:956",
     "kommuner": [
-      "Nässjö",
-      "Eksjö",
-      "Sävsjö",
-      "Tranås"
+      "Nässjö"
+    ]
+  },
+  {
+    "art": "gransångare",
+    "scientificName": "Phylloscopus collybita",
+    "första": "2020-05-26T06:00:00+02:00",
+    "sista": "2020-05-26T06:00:00+02:00",
+    "lokal": "SFTpkt:siteID:2674",
+    "kommuner": [
+      "Nässjö"
     ]
   },
   {
     "art": "gräsand",
     "scientificName": "Anas platyrhynchos",
-    "första": "2019-04-25T06:00:00+02:00",
-    "sista": "2019-04-25T06:00:00+02:00",
-    "lokal": "SFTpkt:siteID:869",
+    "första": "2022-06-01T06:00:00+02:00",
+    "sista": "2022-06-01T06:00:00+02:00",
+    "lokal": "SFTpkt:siteID:2674",
     "kommuner": [
-      "Eksjö"
-    ]
-  },
-  {
-    "art": "grå flugsnappare",
-    "scientificName": "Muscicapa striata",
-    "första": "2017-05-28T06:00:00+02:00",
-    "sista": "2017-05-28T06:00:00+02:00",
-    "lokal": "SFTpkt:siteID:2841",
-    "kommuner": [
-      "Sävsjö"
+      "Nässjö"
     ]
   },
   {
     "art": "gråhäger",
     "scientificName": "Ardea cinerea",
-    "första": "2017-05-07T06:15:00+02:00",
-    "sista": "2017-05-07T06:15:00+02:00",
-    "lokal": "SFTpkt:siteID:870",
+    "första": "2021-06-05T04:00:00+02:00",
+    "sista": "2021-06-05T04:00:00+02:00",
+    "lokal": "SFTstd:siteId:104",
     "kommuner": [
+      "Tranås",
       "Eksjö"
     ]
   },
   {
     "art": "gråkråka",
     "scientificName": "Corvus corone cornix",
-    "första": "2018-05-22T05:20:00+02:00",
-    "sista": "2019-06-02T04:05:00+02:00",
-    "lokal": "SFTstd:siteId:81",
+    "första": "2016-05-31T06:00:00+02:00",
+    "sista": "2020-04-22T05:50:00+02:00",
+    "lokal": "SFTpkt:siteID:2841",
     "kommuner": [
-      "Eksjö",
-      "Sävsjö"
+      "Sävsjö",
+      "Eksjö"
+    ]
+  },
+  {
+    "art": "grönfink",
+    "scientificName": "Chloris chloris",
+    "första": "2017-03-08T10:58:00+01:00",
+    "sista": "2017-03-08T10:58:00+01:00",
+    "lokal": "Runneryd, Nässjö, Sweden",
+    "kommuner": [
+      "Nässjö"
     ]
   },
   {
@@ -143,7 +141,7 @@
     "lokal": "SFTstd:siteId:82",
     "kommuner": [
       "Eksjö",
-      "Tranås"
+      "Sävsjö"
     ]
   },
   {
@@ -155,6 +153,27 @@
     "kommuner": [
       "Eksjö",
       "Nässjö"
+    ]
+  },
+  {
+    "art": "gärdsmyg",
+    "scientificName": "Nannus troglodytes",
+    "första": "2019-06-01T06:00:00+02:00",
+    "sista": "2019-06-01T06:00:00+02:00",
+    "lokal": "SFTpkt:siteID:2841",
+    "kommuner": [
+      "Sävsjö"
+    ]
+  },
+  {
+    "art": "gök",
+    "scientificName": "Cuculus canorus",
+    "första": "2024-06-06T06:05:00+02:00",
+    "sista": "2025-05-31T04:00:00+02:00",
+    "lokal": "SFTpkt:siteID:2874",
+    "kommuner": [
+      "Sävsjö",
+      "Tranås"
     ]
   },
   {
@@ -178,6 +197,16 @@
     ]
   },
   {
+    "art": "järnsparv",
+    "scientificName": "Prunella modularis",
+    "första": "2020-05-24T06:00:00+02:00",
+    "sista": "2020-05-24T06:00:00+02:00",
+    "lokal": "SFTpkt:siteID:2866",
+    "kommuner": [
+      "Nässjö"
+    ]
+  },
+  {
     "art": "kaja",
     "scientificName": "Coloeus monedula",
     "första": "2025-05-27T04:03:00+02:00",
@@ -185,18 +214,18 @@
     "lokal": "SFTstd:siteId:82",
     "kommuner": [
       "Eksjö",
+      "Nässjö",
       "Sävsjö"
     ]
   },
   {
     "art": "kanadagås",
     "scientificName": "Branta canadensis",
-    "första": "2023-07-20T12:47:20+02:00",
-    "sista": "2023-07-20T12:47:20+02:00",
-    "lokal": "Nässjö",
+    "första": "2021-05-24T04:05:00+02:00",
+    "sista": "2021-05-24T04:05:00+02:00",
+    "lokal": "SFTstd:siteId:81",
     "kommuner": [
-      "Nässjö",
-      "Tranås"
+      "Eksjö"
     ]
   },
   {
@@ -206,58 +235,69 @@
     "sista": "2021-05-24T06:00:00+02:00",
     "lokal": "SFTpkt:siteID:2841",
     "kommuner": [
-      "Sävsjö"
+      "Sävsjö",
+      "Eksjö"
     ]
   },
   {
     "art": "koltrast",
     "scientificName": "Turdus merula",
-    "första": "2020-08-05T00:00:00+02:00",
+    "första": "2015-04-29T08:00:00+02:00",
     "sista": "2025-09-30T00:00:00+02:00",
-    "lokal": "Äpplaholm, Brunnstorp",
+    "lokal": "SFTpkt:siteID:2842",
     "kommuner": [
-      "Nässjö",
-      "Eksjö"
+      "Eksjö",
+      "Nässjö"
     ]
   },
   {
-    "art": "ladusvala",
-    "scientificName": "Hirundo rustica",
-    "första": "2023-06-06T04:00:00+02:00",
-    "sista": "2023-06-06T04:00:00+02:00",
-    "lokal": "SFTstd:siteId:78",
+    "art": "kricka",
+    "scientificName": "Anas crecca",
+    "första": "2020-05-26T06:00:00+02:00",
+    "sista": "2020-05-26T06:00:00+02:00",
+    "lokal": "SFTpkt:siteID:2674",
     "kommuner": [
       "Nässjö"
+    ]
+  },
+  {
+    "art": "kungsfågel",
+    "scientificName": "Regulus regulus",
+    "första": "2022-05-31T06:00:00+02:00",
+    "sista": "2022-05-31T06:00:00+02:00",
+    "lokal": "SFTpkt:siteID:2841",
+    "kommuner": [
+      "Sävsjö"
     ]
   },
   {
     "art": "lövsångare",
     "scientificName": "Phylloscopus trochilus",
     "första": "2021-05-26T06:00:00+02:00",
-    "sista": "2021-06-10T04:00:00+02:00",
+    "sista": "2021-05-26T06:00:00+02:00",
     "lokal": "SFTpkt:siteID:2674",
     "kommuner": [
-      "Nässjö",
-      "Tranås"
+      "Nässjö"
     ]
   },
   {
-    "art": "nötskrika",
-    "scientificName": "Garrulus glandarius",
-    "första": "2016-05-08T06:12:00+02:00",
-    "sista": "2020-05-27T04:17:00+02:00",
-    "lokal": "SFTpkt:siteID:870",
+    "art": "mindre korsnäbb",
+    "scientificName": "Loxia curvirostra",
+    "första": "2021-05-29T06:00:00+02:00",
+    "sista": "2021-05-29T06:00:00+02:00",
+    "lokal": "SFTpkt:siteID:2866",
     "kommuner": [
-      "Eksjö"
+      "Nässjö"
     ]
   },
   {
     "art": "nötväcka",
     "scientificName": "Sitta europaea",
-    "första": "2024-07-13T13:15:50+02:00",
+    "första": "2021-06-05T04:00:00+02:00",
     "sista": "2024-07-13T13:15:50+02:00",
-    "lokal": "575 97 Ingatorp, Sverige",
+    "lokal": "SFTstd:siteId:104",
     "kommuner": [
+      "Tranås",
       "Eksjö"
     ]
   },
@@ -268,8 +308,7 @@
     "sista": "2021-05-26T06:00:00+02:00",
     "lokal": "SFTpkt:siteID:2674",
     "kommuner": [
-      "Nässjö",
-      "Eksjö"
+      "Nässjö"
     ]
   },
   {
@@ -293,46 +332,35 @@
     ]
   },
   {
-    "art": "rödvingetrast",
-    "scientificName": "Turdus iliacus",
-    "första": "2018-05-22T05:20:00+02:00",
-    "sista": "2018-05-22T05:20:00+02:00",
-    "lokal": "SFTstd:siteId:81",
+    "art": "rörsångare",
+    "scientificName": "Acrocephalus scirpaceus",
+    "första": "2020-05-26T18:15:00+02:00",
+    "sista": "2020-05-26T18:15:00+02:00",
+    "lokal": "SFTpkt:siteID:3083",
     "kommuner": [
       "Eksjö"
     ]
   },
   {
-    "art": "rördrom",
-    "scientificName": "Botaurus stellaris",
-    "första": "2017-05-28T06:00:00+02:00",
-    "sista": "2017-05-28T06:00:00+02:00",
-    "lokal": "SFTpkt:siteID:2841",
-    "kommuner": [
-      "Sävsjö"
-    ]
-  },
-  {
     "art": "skata",
     "scientificName": "Pica pica",
-    "första": "2017-06-06T06:10:00+02:00",
-    "sista": "2020-05-30T04:00:00+02:00",
-    "lokal": "SFTpkt:siteID:2874",
+    "första": "2020-05-26T06:00:00+02:00",
+    "sista": "2020-05-26T06:00:00+02:00",
+    "lokal": "SFTpkt:siteID:2674",
     "kommuner": [
-      "Sävsjö",
-      "Eksjö",
-      "Tranås"
+      "Nässjö"
     ]
   },
   {
     "art": "skrattmås",
     "scientificName": "Chroicocephalus ridibundus",
-    "första": "2024-07-31T14:55:58+02:00",
+    "första": "2021-05-29T18:15:00+02:00",
     "sista": "2024-07-31T14:55:58+02:00",
-    "lokal": "571 31 Nässjö, Sverige",
+    "lokal": "SFTpkt:siteID:3083",
     "kommuner": [
-      "Nässjö",
-      "Sävsjö"
+      "Eksjö",
+      "Sävsjö",
+      "Nässjö"
     ]
   },
   {
@@ -348,32 +376,21 @@
   {
     "art": "spillkråka",
     "scientificName": "Dryocopus martius",
-    "första": "2021-06-06T04:02:00+02:00",
-    "sista": "2021-06-06T04:02:00+02:00",
-    "lokal": "SFTstd:siteId:82",
+    "första": "2022-06-02T06:00:00+02:00",
+    "sista": "2022-06-02T06:00:00+02:00",
+    "lokal": "SFTpkt:siteID:2866",
     "kommuner": [
-      "Eksjö"
+      "Nässjö"
     ]
   },
   {
     "art": "stare",
     "scientificName": "Sturnus vulgaris",
-    "första": "2015-05-29T00:00:00+02:00",
-    "sista": "2019-06-02T04:05:00+02:00",
-    "lokal": "Sandsjöfors, Nygård",
+    "första": "2025-06-04T04:36:00+02:00",
+    "sista": "2025-06-04T04:36:00+02:00",
+    "lokal": "SFTstd:siteId:76",
     "kommuner": [
-      "Nässjö",
-      "Eksjö"
-    ]
-  },
-  {
-    "art": "steglits",
-    "scientificName": "Carduelis carduelis",
-    "första": "2017-05-24T06:00:00+02:00",
-    "sista": "2017-05-24T06:00:00+02:00",
-    "lokal": "SFTpkt:siteID:2674",
-    "kommuner": [
-      "Nässjö"
+      "Sävsjö"
     ]
   },
   {
@@ -389,100 +406,103 @@
   {
     "art": "storlom",
     "scientificName": "Gavia arctica",
-    "första": "2018-04-21T06:05:00+02:00",
-    "sista": "2019-04-25T06:00:00+02:00",
-    "lokal": "SFTpkt:siteID:869",
+    "första": "2015-04-29T08:00:00+02:00",
+    "sista": "2018-04-21T06:05:00+02:00",
+    "lokal": "SFTpkt:siteID:2842",
     "kommuner": [
       "Eksjö"
-    ]
-  },
-  {
-    "art": "större hackspett",
-    "scientificName": "Dendrocopos major",
-    "första": "2019-06-02T04:05:00+02:00",
-    "sista": "2019-06-02T04:05:00+02:00",
-    "lokal": "SFTstd:siteId:82",
-    "kommuner": [
-      "Eksjö",
-      "Tranås"
     ]
   },
   {
     "art": "svarthätta",
     "scientificName": "Sylvia atricapilla",
-    "första": "2016-05-08T06:12:00+02:00",
-    "sista": "2016-05-08T06:12:00+02:00",
-    "lokal": "SFTpkt:siteID:870",
+    "första": "2025-06-04T04:36:00+02:00",
+    "sista": "2025-06-04T04:36:00+02:00",
+    "lokal": "SFTstd:siteId:76",
     "kommuner": [
-      "Eksjö"
+      "Sävsjö"
+    ]
+  },
+  {
+    "art": "svartmes",
+    "scientificName": "Periparus ater",
+    "första": "2022-05-31T06:00:00+02:00",
+    "sista": "2022-05-31T06:00:00+02:00",
+    "lokal": "SFTpkt:siteID:2841",
+    "kommuner": [
+      "Sävsjö"
     ]
   },
   {
     "art": "svartvit flugsnappare",
     "scientificName": "Ficedula hypoleuca",
-    "första": "2017-05-28T06:00:00+02:00",
-    "sista": "2020-06-09T04:00:00+02:00",
+    "första": "2019-06-01T06:00:00+02:00",
+    "sista": "2019-06-01T06:00:00+02:00",
     "lokal": "SFTpkt:siteID:2841",
     "kommuner": [
-      "Sävsjö",
-      "Nässjö"
+      "Sävsjö"
     ]
   },
   {
     "art": "sädesärla",
     "scientificName": "Motacilla alba",
-    "första": "2019-04-25T06:00:00+02:00",
+    "första": "2021-05-24T04:05:00+02:00",
     "sista": "2023-05-27T04:30:00+02:00",
-    "lokal": "SFTpkt:siteID:869",
+    "lokal": "SFTstd:siteId:81",
     "kommuner": [
-      "Eksjö",
-      "Tranås"
+      "Eksjö"
+    ]
+  },
+  {
+    "art": "sånglärka",
+    "scientificName": "Alauda arvensis",
+    "första": "2023-06-04T06:05:00+02:00",
+    "sista": "2023-06-04T06:05:00+02:00",
+    "lokal": "SFTpkt:siteID:2874",
+    "kommuner": [
+      "Sävsjö"
     ]
   },
   {
     "art": "sångsvan",
     "scientificName": "Cygnus cygnus",
     "första": "2017-05-07T06:15:00+02:00",
-    "sista": "2020-05-30T04:00:00+02:00",
+    "sista": "2017-05-07T06:15:00+02:00",
     "lokal": "SFTpkt:siteID:870",
     "kommuner": [
-      "Eksjö",
-      "Tranås"
+      "Eksjö"
     ]
   },
   {
     "art": "talgoxe",
     "scientificName": "Parus major",
     "första": "2017-05-07T06:15:00+02:00",
-    "sista": "2020-05-30T04:00:00+02:00",
+    "sista": "2017-05-07T06:15:00+02:00",
     "lokal": "SFTpkt:siteID:870",
     "kommuner": [
-      "Eksjö",
-      "Tranås"
+      "Eksjö"
     ]
   },
   {
     "art": "talltita",
     "scientificName": "Poecile montanus",
     "första": "2024-07-12T11:13:28+02:00",
-    "sista": "2024-07-12T11:13:28+02:00",
+    "sista": "2025-05-31T04:00:00+02:00",
     "lokal": "Tornsbo, Ingatorp, F, SE",
     "kommuner": [
       "Eksjö",
-      "Tranås",
-      "Sävsjö"
+      "Tranås"
     ]
   },
   {
     "art": "taltrast",
     "scientificName": "Turdus philomelos",
-    "första": "2019-08-15T00:00:00+02:00",
-    "sista": "2019-08-15T00:00:00+02:00",
-    "lokal": "Äpplaholm, Brunnstorp",
+    "första": "2015-04-19T06:10:00+02:00",
+    "sista": "2020-05-26T06:00:00+02:00",
+    "lokal": "SFTpkt:siteID:869",
     "kommuner": [
-      "Nässjö",
-      "Tranås",
-      "Eksjö"
+      "Eksjö",
+      "Nässjö"
     ]
   },
   {
@@ -492,49 +512,69 @@
     "sista": "2022-06-05T04:06:00+02:00",
     "lokal": "SFTstd:siteId:82",
     "kommuner": [
-      "Eksjö",
-      "Nässjö"
+      "Eksjö"
     ]
   },
   {
     "art": "tofsvipa",
     "scientificName": "Vanellus vanellus",
-    "första": "2018-05-22T05:20:00+02:00",
-    "sista": "2018-05-22T05:20:00+02:00",
-    "lokal": "SFTstd:siteId:81",
+    "första": "2022-06-06T06:05:00+02:00",
+    "sista": "2022-06-06T06:05:00+02:00",
+    "lokal": "SFTpkt:siteID:2874",
     "kommuner": [
-      "Eksjö"
+      "Sävsjö"
+    ]
+  },
+  {
+    "art": "tornfalk",
+    "scientificName": "Falco tinnunculus",
+    "första": "2022-07-05T00:00:00+02:00",
+    "sista": "2026-06-21T00:00:00+02:00",
+    "lokal": "Forserum, Tryggarp",
+    "kommuner": [
+      "Nässjö"
     ]
   },
   {
     "art": "tornseglare",
     "scientificName": "Apus apus",
-    "första": "2017-06-06T06:10:00+02:00",
-    "sista": "2021-06-06T04:02:00+02:00",
-    "lokal": "SFTpkt:siteID:2874",
+    "första": "2021-05-29T06:00:00+02:00",
+    "sista": "2021-05-29T06:00:00+02:00",
+    "lokal": "SFTpkt:siteID:2866",
     "kommuner": [
-      "Sävsjö",
-      "Eksjö"
-    ]
-  },
-  {
-    "art": "trädgårdssångare",
-    "scientificName": "Sylvia borin",
-    "första": "2019-05-26T05:00:00+02:00",
-    "sista": "2019-05-26T05:00:00+02:00",
-    "lokal": "SFTstd:siteId:81",
-    "kommuner": [
-      "Eksjö"
+      "Nässjö"
     ]
   },
   {
     "art": "trädpiplärka",
     "scientificName": "Anthus trivialis",
-    "första": "2025-05-27T04:03:00+02:00",
+    "första": "2021-06-05T04:00:00+02:00",
     "sista": "2025-05-27T04:03:00+02:00",
-    "lokal": "SFTstd:siteId:82",
+    "lokal": "SFTstd:siteId:104",
     "kommuner": [
-      "Eksjö"
+      "Tranås",
+      "Eksjö",
+      "Nässjö"
+    ]
+  },
+  {
+    "art": "turkduva",
+    "scientificName": "Streptopelia decaocto",
+    "första": "2019-05-29T06:00:00+02:00",
+    "sista": "2019-05-29T06:00:00+02:00",
+    "lokal": "SFTpkt:siteID:2866",
+    "kommuner": [
+      "Nässjö"
+    ]
+  },
+  {
+    "art": "törnsångare",
+    "scientificName": "Curruca communis",
+    "första": "2019-05-29T06:00:00+02:00",
+    "sista": "2019-05-29T06:00:00+02:00",
+    "lokal": "SFTpkt:siteID:2866",
+    "kommuner": [
+      "Nässjö"
     ]
   },
   {
